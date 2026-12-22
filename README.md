@@ -14,13 +14,15 @@ A Flarum extension that adds support for AVIF image format in posts.
 
 ## Requirements
 
-- Flarum ^1.0
-- PHP 8.2+ (recommended for full functionality with image dimensions)
+- Flarum ^2.0
+- PHP 8.3+
+
+> For Flarum 1.x support, use version `^1.0`: `composer require dshovchko/flarum-avif-support:^1.0`
 
 ## Installation
 
 ```bash
-composer require dshovchko/flarum-avif-support
+composer require dshovchko/flarum-avif-support:^2.0
 ```
 
 ## Usage
@@ -39,9 +41,9 @@ Or use Markdown:
 
 ## Compatibility
 
+- Flarum 2.x (`v2.0+`), Flarum 1.x (`v1.0`)
 - Works with `dshovchko/flarum-image-dimensions` extension
-- PHP 8.1: AVIF images display but dimensions may not be detected
-- PHP 8.2+: Full support including automatic dimension detection
+- Full support including automatic AVIF dimension detection on PHP 8.3+
 
 ## Links
 
